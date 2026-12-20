@@ -25,7 +25,7 @@ const theme = extendTheme({
     global: {
       body: { bg: "#090d14", color: "#edf2f7" },
       "*": { boxSizing: "border-box" },
-      "::selection": { bg: "teal.400", color: "gray.950" },
+      "::selection": { bg: "blue.400", color: "gray.950" },
     },
   },
 });

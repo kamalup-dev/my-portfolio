@@ -37,7 +37,7 @@ export default function Nav() {
       <Container maxW="7xl" h="72px" display="flex" alignItems="center" justifyContent="space-between">
         <Link href="#hero" _hover={{ textDecoration: "none" }}>
           <Flex align="center" gap={3}>
-            <Flex w="38px" h="38px" border="1px solid" borderColor="teal.400" align="center" justify="center" color="teal.300" fontWeight="800">
+            <Flex w="38px" h="38px" border="1px solid" borderColor="blue.400" align="center" justify="center" color="blue.300" fontWeight="800">
               {ProfileData.logo}
             </Flex>
             <Text fontWeight="700" letterSpacing="0.08em" fontSize="sm" color="white">
@@ -48,11 +48,11 @@ export default function Nav() {
         {isDesktop ? (
           <Stack direction="row" spacing={1}>
             {links.map(([label, id]) => (
-              <Button key={id} variant="ghost" size="sm" onClick={() => scrollTo(id)} color="gray.300" _hover={{ color: "teal.300", bg: "whiteAlpha.100" }}>
+              <Button key={id} variant="ghost" size="sm" onClick={() => scrollTo(id)} color="gray.300" _hover={{ color: "blue.300", bg: "whiteAlpha.100" }}>
                 {label}
               </Button>
             ))}
-            <Button as="a" href={`mailto:${ProfileData.email}`} size="sm" ml={3} variant="outline" colorScheme="teal" borderColor="teal.400">
+            <Button as="a" href={`mailto:${ProfileData.email}`} size="sm" ml={3} variant="outline" colorScheme="blue" borderColor="blue.400">
               Get in touch
             </Button>
           </Stack>

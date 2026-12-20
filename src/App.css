@@ -16,14 +16,14 @@ body {
   inset: 72px 0 0 50%;
   opacity: 0.16;
   background-image:
-    linear-gradient(rgba(94, 234, 212, 0.22) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(94, 234, 212, 0.22) 1px, transparent 1px);
+    linear-gradient(rgba(130, 170, 255, 0.22) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(130, 170, 255, 0.22) 1px, transparent 1px);
   background-size: 56px 56px;
   mask-image: linear-gradient(to left, black, transparent);
 }
 
 .section-kicker {
-  color: #5eead4;
+  color: #82aaff;
   font-family: monospace;
   font-size: 13px;
   letter-spacing: 0.16em;
@@ -39,7 +39,7 @@ body {
 
 .capability-card:hover,
 .project-card:hover {
-  border-color: rgba(94, 234, 212, 0.55);
+  border-color: rgba(130, 170, 255, 0.55);
   transform: translateY(-4px);
-  background: linear-gradient(145deg, rgba(94, 234, 212, 0.07), rgba(255, 255, 255, 0.012));
+  background: linear-gradient(145deg, rgba(130, 170, 255, 0.07), rgba(255, 255, 255, 0.012));
 }
