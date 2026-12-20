@@ -1,171 +1,33 @@
-import {
-  Divider,
-  Stack,
-  Text,
-  Container,
-  Box,
-  HStack,
-  Button,
-  ButtonGroup,
-  Card,
-  CardBody,
-  Image,
-  Heading,
-  SimpleGrid,
-  Badge,
-  Link,
-  Center,
-} from "@chakra-ui/react";
-import { Fade } from "react-reveal";
-import { useState } from "react";
-// import OtherProjectsArray from "./OtherProjectsArray";
-import { ProjectTags } from "../Data/TagsData";
+import { Badge, Box, Container, Flex, Heading, SimpleGrid, Text } from "@chakra-ui/react";
 import ProjectsData from "../Data/ProjectsData";
 
-export default function Projects({ color }) {
-    const projects = ProjectsData
-    // const others = OtherProjectsArray();
-    const options = ProjectTags
-    console.log(options)
-    
-    const [selected, setSelected] = useState("All");
-
-    const handleSelected = (value) => {
-      setSelected(value);
-    };
-    
+export default function Projects() {
   return (
-    <>
-      <Container maxW={"3xl"} id="projects">
-        <Stack
-          as={Box}
-          textAlign={"center"}
-          spacing={{ base: 8, md: 14 }}
-          pb={{ base: 20, md: 36 }}
-        >
-          <Stack align="center" direction="row" p={4}>
-            <HStack mx={4}>
-              <Text color={`${color}.400`} fontWeight={800}>
-                03
-              </Text>
-              <Text fontWeight={800}>Projects</Text>
-            </HStack>
-            <Divider orientation="horizontal" />
-          </Stack>
-          <Stack px={4} spacing={4}>
-            {projects.map((project) => (
-              <Fade bottom>
-                <Card
-                  key={project.name}
-                  direction={{
-                    base: "column",
-                  }}
-                  overflow="hidden"
-                >
-                  <Image objectFit="cover" src={project.image} />
-
-                  <Stack>
-                    <CardBody align="left">
-                      <Heading size="md">{project.name}</Heading>
-
-                      <Text py={2}>{project.description}</Text>
-
-                      <HStack py={2}>
-                        {project.buttons.map((button) => (
-                          <a key={button.text} href={button.href} target="_blank" rel="noopener noreferrer">
-                            <Button color={`${color}.400`}>
-                              {button.text}
-                            </Button>
-                          </a>
-                        ))}
-                      </HStack>
-                      <HStack pt={4} spacing={2}>
-                        {project.badges.map((badge) => (
-                          <Badge
-                            key={badge.text}
-                            colorScheme={badge.colorScheme}
-                          >
-                            {badge.text}
-                          </Badge>
-                        ))}
-                      </HStack>
-                    </CardBody>
-                  </Stack>
-                </Card>
-              </Fade>
-            ))}
-          </Stack>
-          {/* <Text color={"gray.600"} fontSize={"xl"} px={4}>
-            Other Projects
-          </Text>
-          <Center px={4}>
-            <ButtonGroup variant="outline">
-              <Button
-                colorScheme={selected === "All" ? `${color}` : "gray"}
-                onClick={() => handleSelected("All")}
-              >
-                All
-              </Button>
-              {options.map((option) => (
-                <Button
-                  colorScheme={selected === option.value ? `${color}` : "gray"}
-                  onClick={() => handleSelected(option.value)}
-                >
-                  {option.value}
-                </Button>
-              ))}
-            </ButtonGroup>
-          </Center> */}
-          {/* <SimpleGrid columns={[1, 2, 3]} px={4} spacing={4}>
-            {others
-              .filter((other) => {
-                if (selected === "All") {
-                  return true;
-                } else {
-                  return other.tags.includes(selected);
-                }
-              })
-              .map((other) => (
-                <Fade bottom>
-                  <Card key={other.name}>
-                    <Stack>
-                      <CardBody align="left" h={[null, "40vh"]}>
-                        <Heading size="sm">{other.name}</Heading>
-
-                        <Text fontSize="sm" py={2}>
-                          {other.description}
-                        </Text>
-
-                        <HStack spacing={2}>
-                          {other.buttons.map((button) => (
-                            <Link
-                              key={button.text}
-                              href={button.href}
-                              color={`${color}.400`}
-                            >
-                              {button.text}
-                            </Link>
-                          ))}
-                        </HStack>
-                        <HStack flexWrap="wrap" pt={4} spacing={2}>
-                          {other.badges.map((badge) => (
-                            <Badge
-                              my={2}
-                              key={badge.text}
-                              colorScheme={badge.colorScheme}
-                            >
-                              {badge.text}
-                            </Badge>
-                          ))}
-                        </HStack>
-                      </CardBody>
-                    </Stack>
-                  </Card>
-                </Fade>
-              ))}
-          </SimpleGrid> */}
-        </Stack>
+    <Box id="projects" py={{ base: 20, md: 28 }} bg="gray.950">
+      <Container maxW="7xl">
+        <Text className="section-kicker">03 / WORK</Text>
+        <Heading mt={5} fontSize={{ base: "3xl", md: "5xl" }} letterSpacing="-0.03em">Products I&apos;ve helped build</Heading>
+        <SimpleGrid columns={{ base: 1, md: 2 }} gap={5} mt={{ base: 12, md: 16 }}>
+          {ProjectsData.map((project, index) => (
+            <Box key={project.name} className="project-card" p={{ base: 6, md: 8 }} minH="390px" display="flex" flexDirection="column" justify="space-between">
+              <Flex justify="space-between" color="gray.600" fontFamily="mono">
+                <Text>0{index + 1}</Text>
+                <Text>{project.period}</Text>
+              </Flex>
+              <Box mt={10}>
+                <Heading size="xl">{project.name}</Heading>
+                <Text mt={4} color="gray.300" lineHeight="1.8">{project.description}</Text>
+                <Box mt={5} pl={4} borderLeft="2px solid" borderColor="teal.400">
+                  {project.highlights.map((highlight) => <Text key={highlight} color="gray.400" fontSize="sm" mt={1}>{highlight}</Text>)}
+                </Box>
+              </Box>
+              <Flex mt={8} gap={2} wrap="wrap">
+                {project.badges.map((badge) => <Badge key={badge} bg="whiteAlpha.100" color="teal.200" px={3} py={1}>{badge}</Badge>)}
+              </Flex>
+            </Box>
+          ))}
+        </SimpleGrid>
       </Container>
-    </>
+    </Box>
   );
 }

@@ -1,64 +1,25 @@
-import {
-  Divider,
-  Stack,
-  Text,
-  Container,
-  Box,
-  HStack,
-  Heading,
-  Center,
-} from "@chakra-ui/react";
-import { FaLinkedin, FaGithub, FaEnvelope } from "react-icons/fa";
+import { Box, Button, Container, Heading, Link, Text } from "@chakra-ui/react";
+import { FaEnvelope, FaLinkedin } from "react-icons/fa";
 import ProfileData from "../Data/ProfileData";
 
-export default function Contact({ color }) {
-  const profile = ProfileData
-  const linkedin = () => {
-    window.open(`${profile.linkedin}`, "_blank", "noreferrer,noopener");
-  };
-  const github = () => {
-    window.open(`${profile.github}`, "_blank", "noreferrer,noopener");
-  };
-  const email = () => {
-    window.open(`mailto:${profile.email}`, "_blank", "noreferrer,noopener");
-  };
+export default function Contact() {
   return (
-    <>
-      <Container maxW={"3xl"} id="contact">
-        <Stack
-          as={Box}
-          textAlign={"center"}
-          spacing={{ base: 8, md: 14 }}
-          pb={{ base: 20, md: 36 }}
-        >
-          <Stack align="center" direction="row" p={4}>
-            <HStack mx={4}>
-              <Text color={`${color}.400`} fontWeight={800}>
-                04
-              </Text>
-              <Text fontWeight={800}>Contact</Text>
-            </HStack>
-            <Divider orientation="horizontal" />
-          </Stack>
-          <Stack spacing={4} as={Container} maxW={"3xl"} textAlign={"center"}>
-            <Heading fontSize={"3xl"}>Let's stay in touch!</Heading>
-            <Text color={"gray.600"} fontSize={"xl"} px={4}>
-              {profile.contact}
-            </Text>
-            <Text color={`${color}.500`} fontWeight={600} fontSize={"lg"} px={4}>
-              {profile.email}
-            </Text>
-            <Center>
-              <HStack pt={4} spacing={4}>
-                <FaLinkedin className="cursor-pointer" onClick={linkedin} size={28} />
-                <FaGithub className="cursor-pointer" onClick={github} size={28} />
-                <FaEnvelope className="cursor-pointer" onClick={email} size={28} />
-              </HStack>
-            </Center>
-          </Stack>
-        </Stack>
+    <Box id="contact" py={{ base: 20, md: 28 }} borderTop="1px solid" borderColor="whiteAlpha.100">
+      <Container maxW="7xl">
+        <Text className="section-kicker">04 / CONTACT</Text>
+        <Heading mt={5} maxW="850px" fontSize={{ base: "4xl", md: "7xl" }} lineHeight="1" letterSpacing="-0.045em">
+          Have a product to build?
+        </Heading>
+        <Text mt={7} color="gray.300" fontSize={{ base: "lg", md: "xl" }} maxW="650px">
+          {ProfileData.contact}
+        </Text>
+        <Box mt={10} display="flex" gap={4} flexWrap="wrap">
+          <Button as="a" href={`mailto:${ProfileData.email}`} leftIcon={<FaEnvelope />} colorScheme="teal" size="lg">Email me</Button>
+          <Button as="a" href={ProfileData.linkedin} isExternal leftIcon={<FaLinkedin />} variant="outline" size="lg" borderColor="gray.600">LinkedIn</Button>
+        </Box>
+        <Text mt={8} color="gray.500">{ProfileData.phone} · {ProfileData.email}</Text>
+        <Link href={ProfileData.github} isExternal color="teal.300" fontSize="sm" mt={3} display="inline-block">github.com/kamalup-dev</Link>
       </Container>
-    </>
+    </Box>
   );
 }
-

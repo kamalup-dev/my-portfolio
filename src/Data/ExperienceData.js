@@ -1,147 +1,48 @@
 const ExperienceData = [
-    {
-        "image": "../assets/logodtb.webp",
-        "company": "DataToBiz",
-        "position": "Full Stack Developer",
-        "duration": "Mar'23 - Present",
-        "badges": [
-            {
-                "name": "React.js",
-                "colorScheme": "blue"
-            },
-            {
-                "name": "Redux",
-                "colorScheme": "blue"
-            },
-            {
-                "name": "JavaScript",
-                "colorScheme": "blue"
-            },
-            {
-                "name": "HTML 5",
-                "colorScheme": "blue"
-            },
-            {
-                "name": "CSS 3",
-                "colorScheme": "blue"
-            },
-            {
-                "name": "Bootstarp 4,5",
-                "colorScheme": "blue"
-            },
-            {
-                "name": "Python",
-                "colorScheme": "blue"
-            },
-            {
-                "name": "Flask",
-                "colorScheme": "blue"
-            },
-            {
-                "name": "MySQL",
-                "colorScheme": "blue"
-            },
-            {
-                "name": "Node.js",
-                "colorScheme": "blue"
-            },
-            {
-                "name": "Express.js",
-                "colorScheme": "blue"
-            }
-        ],
-        "listItems": [
-            "Collaborated with fellow engineers to evaluate software and hardware interfaces.\r",
-            "Discussed project progress with customers, collected feedback on different stages and directly addressed concerns.\r",
-            "Managed development milestones from initial steps through final delivery.\r",
-            "Build an In-house project from start to end ( backend, frontend to domain, ssl and deployment on Apache Server) using Node.js and React.js with bootstrap and material-ui and managed some Interns along the way.\r",
-            "Developed functional databases, applications and servers to support websites on back-end.\r"
-        ],
-        "tags": "DataToBiz"
-    },
-    {
-        "image": "../assets/logodtb.webp",
-        "company": "DataToBiz",
-        "position": "Full Stack Developer (Intern)",
-        "duration": "Sept'22 - Mar'23",
-        "badges": [
-            {
-                "name": "React.js",
-                "colorScheme": "blue"
-            },
-            {
-                "name": "Redux",
-                "colorScheme": "blue"
-            },
-            {
-                "name": "HTML 5",
-                "colorScheme": "blue"
-            },
-            {
-                "name": "CSS 3",
-                "colorScheme": "blue"
-            },
-            {
-                "name": "JavaScript",
-                "colorScheme": "blue"
-            },
-            {
-                "name": "Bootstarp 4",
-                "colorScheme": "blue"
-            },
-            {
-                "name": "Python",
-                "colorScheme": "blue"
-            },
-            {
-                "name": "Flask",
-                "colorScheme": "blue"
-            },
-            {
-                "name": "MySQL",
-                "colorScheme": "blue"
-            }
-        ],
-        "listItems": [
-            "Worked with senior developers and designers to implement in-house project using HTML, CSS, JavaScript, React, Redux, Flask, Postman, MySql and Python.\r",
-            "Worked on an In-house project (HielakeAi) solely, Backend to Frontend. Creating APIs and Responsive UI Design. \r",
-            "Worked with AI Team and Designers to achieve functionalities and beautiful design.\r"
-        ],
-        "tags": "DataToBiz"
-    },
-    {
-        "image": "../assets/flipkartlogo.png",
-        "company": "Flipkart",
-        "position": "Operations (Intern)",
-        "duration": "Feb'22 - May'22",
-        "badges": [
-            {
-                "name": "Inventory Management.",
-                "colorScheme": "blue"
-            },
-            {
-                "name": "Auditing",
-                "colorScheme": "blue"
-            },
-            {
-                "name": "Inbound",
-                "colorScheme": "blue"
-            },
-            {
-                "name": "Outbount",
-                "colorScheme": "blue"
-            },
-            {
-                "name": "QC",
-                "colorScheme": "blue"
-            }
-        ],
-        "listItems": [
-            "Learn various Warehousing techniques and worked closely with the on floor team.\r",
-            "Explaore and worked in all major parts of operations in Ekart Warehouse."
-        ],
-        "tags": "Flipkart"
-    }
-]
+  {
+    company: "DataToBiz",
+    position: "Full Stack Developer",
+    duration: "Mar 2024 – Present",
+    location: "Mohali, Punjab",
+    summary:
+      "Owning full-stack product work across frontend, backend, integrations, deployment, performance, and delivery.",
+    listItems: [
+      "Develop and maintain REST APIs with Node.js/Express.js and Python/Flask, reducing API response time by up to 40%.",
+      "Build responsive React.js experiences that contributed to a 25% improvement in user engagement.",
+      "Integrate Stripe and Peach payment gateways, supporting more than 1,000 transactions per month.",
+      "Optimize MySQL, PostgreSQL, and MongoDB queries, reducing application latency by up to 35%.",
+      "Support AWS/GCP deployments and CI/CD pipelines, with 99.9% application uptime.",
+      "Contribute to solution design, AI-enabled products, code reviews, cross-functional delivery, and intern guidance.",
+    ],
+    badges: ["React.js", "Node.js", "Express.js", "Python", "Flask", "AWS", "GCP", "REST APIs"],
+  },
+  {
+    company: "DataToBiz",
+    position: "Junior Full Stack Developer",
+    duration: "Mar 2023 – Feb 2024",
+    location: "Mohali, Punjab",
+    summary:
+      "Delivered production frontend and backend features for web applications.",
+    listItems: [
+      "Built components and backend functionality using React.js, JavaScript, Node.js, and Python/Flask.",
+      "Implemented REST APIs, database operations, authentication, and third-party integrations.",
+      "Collaborated with senior developers to debug issues, improve performance, and ship product features.",
+    ],
+    badges: ["React.js", "JavaScript", "Node.js", "Python", "Flask", "Databases"],
+  },
+  {
+    company: "DataToBiz",
+    position: "Software Development Intern",
+    duration: "Sep 2022 – Feb 2023",
+    location: "Mohali, Punjab",
+    summary:
+      "Supported full-stack feature development in a collaborative product environment.",
+    listItems: [
+      "Assisted with frontend implementation and backend/API development using React.js, Python/Flask, and MySQL.",
+      "Contributed to testing, debugging, and responsive interface development.",
+    ],
+    badges: ["React.js", "JavaScript", "Python", "Flask", "MySQL"],
+  },
+];
 
-export default ExperienceData
+export default ExperienceData;

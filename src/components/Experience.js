@@ -1,131 +1,39 @@
-import {
-  Divider,
-  Stack,
-  Text,
-  Container,
-  Box,
-  HStack,
-  Card,
-  CardHeader,
-  CardBody,
-  CardFooter,
-  Flex,
-  Badge,
-  Image,
-  List,
-  ListItem,
-  ListIcon,
-  Button,
-  ButtonGroup,
-  Center,
-} from "@chakra-ui/react";
-import { ChevronRightIcon } from "@chakra-ui/icons";
-import { Fade } from "react-reveal";
-import { useState, useEffect } from "react";
+import { Badge, Box, Container, Flex, Heading, ListItem, Text, UnorderedList } from "@chakra-ui/react";
 import ExperienceData from "../Data/ExperienceData";
-import { ExperienceTags } from "../Data/TagsData";
 
-export default function Experience({ color }) {
-  const experience = ExperienceData
-  const options = ExperienceTags
-  const [selected, setSelected] = useState("");
-
-  useEffect(() => {
-    if (options.length > 0) {
-      setSelected(options[0].value);
-    }
-  }, [options]);
-  
-  const handleSelected = (value) => {
-
-    console.log(experience)
-    setSelected(value);
-  };
-
+export default function Experience() {
   return (
-    <>
-      <Container maxW={"3xl"} id="experience">
-        <Stack
-          as={Box}
-          textAlign={"center"}
-          spacing={{ base: 8, md: 14 }}
-          pb={{ base: 20, md: 36 }}
-        >
-          <Stack align="center" direction="row" px={4}>
-            <HStack mx={4}>
-              <Text color={`${color}.400`} fontWeight={800}>
-                02
-              </Text>
-              <Text fontWeight={800}>Experience</Text>
-            </HStack>
-            <Divider orientation="horizontal" />
-          </Stack>
-          <Center px={4}>
-            <ButtonGroup variant="outline">
-              {options.map((option) => (
-                <Button
-                  colorScheme={selected === option.value ? `${color}` : "gray"}
-                  onClick={() => handleSelected(option.value)}
-                >
-                  {option.value}
-                </Button>
-              ))}
-            </ButtonGroup>
-          </Center>
-          <Stack px={4} spacing={4}>
-            {experience
-              .filter((exp) => exp.tags.includes(selected))
-              .map((exp) => (
-                <Fade bottom>
-                  <Card key={exp.company} size="sm">
-                    <CardHeader>
-                      <Flex justifyContent="space-between">
-                        <HStack>
-                          <Image src={exp.image} h={50} />
-                          <Box px={2} align="left">
-                            <Text fontWeight={600}>{exp.company}</Text>
-                            <Text>{exp.position}</Text>
-                          </Box>
-                        </HStack>
-                        <Text px={2} fontWeight={300}>
-                          {exp.duration}
-                        </Text>
-                      </Flex>
-                    </CardHeader>
-                    <CardBody>
-                      <Flex>
-                        <List align="left" spacing={3}>
-                          {exp.listItems.map((item, index) => (
-                            <ListItem key={index}>
-                              <ListIcon
-                                boxSize={6}
-                                as={ChevronRightIcon}
-                                color={`${color}.500`}
-                              />
-                              {item}
-                            </ListItem>
-                          ))}
-                        </List>
-                      </Flex>
-                    </CardBody>
-                    <CardFooter>
-                      <HStack style={{flexWrap: "wrap", gap: "10px 0"}} spacing={2}>
-                        {exp.badges.map((badge) => (
-                          <Badge
-                            key={badge.name}
-                            colorScheme={badge.colorScheme}
-                          >
-                            {badge.name}
-                          </Badge>
-                        ))}
-                      </HStack>
-                    </CardFooter>
-                  </Card>
-                </Fade>
-              ))}
-          </Stack>
-        </Stack>
+    <Box id="experience" py={{ base: 20, md: 28 }} borderTop="1px solid" borderColor="whiteAlpha.100">
+      <Container maxW="7xl">
+        <Text className="section-kicker">02 / EXPERIENCE</Text>
+        <Heading mt={5} fontSize={{ base: "3xl", md: "5xl" }} letterSpacing="-0.03em">Selected experience</Heading>
+        <Box mt={{ base: 12, md: 16 }}>
+          {ExperienceData.map((exp, index) => (
+            <Flex key={`${exp.position}-${exp.duration}`} direction={{ base: "column", md: "grid" }} templateColumns="220px 1fr" gap={{ base: 5, md: 12 }} py={10} borderTop="1px solid" borderColor="whiteAlpha.200">
+              <Box>
+                <Text color="teal.300" fontWeight="700">{exp.duration}</Text>
+                <Text color="gray.500" mt={2} fontSize="sm">{exp.location}</Text>
+              </Box>
+              <Box>
+                <Flex justify="space-between" align="start" gap={4}>
+                  <Box>
+                    <Heading size="lg">{exp.position}</Heading>
+                    <Text color="teal.300" mt={1} fontWeight="600">{exp.company}</Text>
+                  </Box>
+                  <Text color="gray.600" fontSize="sm" display={{ base: "none", md: "block" }}>0{index + 1}</Text>
+                </Flex>
+                <Text color="gray.400" mt={4}>{exp.summary}</Text>
+                <UnorderedList mt={5} spacing={3} color="gray.300" pl={4}>
+                  {exp.listItems.map((item) => <ListItem key={item}>{item}</ListItem>)}
+                </UnorderedList>
+                <Flex mt={6} gap={2} wrap="wrap">
+                  {exp.badges.map((badge) => <Badge key={badge} variant="outline" colorScheme="teal" px={3} py={1}>{badge}</Badge>)}
+                </Flex>
+              </Box>
+            </Flex>
+          ))}
+        </Box>
       </Container>
-    </>
+    </Box>
   );
 }

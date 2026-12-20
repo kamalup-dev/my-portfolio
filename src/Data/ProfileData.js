@@ -1,14 +1,19 @@
 const ProfileData = {
-    "siteName": "",
-    "headerName": "Hi, my name is Kamal.",
-    "headerRole": "I'm a Full Stack Developer.",
-    "headerDesc": "🌐 Master of All Trades: Node, React, and Python - Uniting for Brilliance! 🚀🐍🔗.",
-    "about": "Elevate user experiences with stunning front-end in React, backed by Node's real-time prowess, and Python's versatile backend. As a Full Stack Maestro, I orchestrate innovation and functionality in one symphonic code. Let's shape a connected tomorrow!.",
-    "contact": "Feel free to reach out if you're in need of a skilled developer to bring your ideas to life!",
-    "linkedin": "https://www.linkedin.com/in/kamalup-dev/",
-    "github": "https://github.com/kamalup-dev",
-    "email": "kamalup.dev@gmail.com",
-    "logo": "KAMAL"
-}
+  siteName: "Kamal Upadhyay",
+  headerName: "Kamal Upadhyay",
+  headerRole: "Full Stack Developer",
+  headerDesc:
+    "I design and ship dependable web products—from responsive React interfaces and robust APIs to cloud deployments and AI-enabled experiences.",
+  about:
+    "Full Stack Developer with 4+ years of experience building and deploying production web applications at DataToBiz. I work across React.js, Node.js/Express.js, Python/Flask, Java, REST APIs, relational and NoSQL databases, and cloud platforms. My focus is practical: clear architecture, measurable performance, reliable delivery, and thoughtful collaboration.",
+  contact:
+    "Available for full-stack engineering opportunities and product conversations.",
+  phone: "+91 7303679460",
+  location: "Shamli, Uttar Pradesh, India",
+  linkedin: "https://www.linkedin.com/in/kamalup-dev/",
+  github: "https://github.com/kamalup-dev",
+  email: "kamalup.dev@gmail.com",
+  logo: "KU",
+};
 
-export default ProfileData
+export default ProfileData;
