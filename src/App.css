@@ -2,28 +2,27 @@ html { scroll-behavior: smooth; }
 
 body {
   overflow-x: hidden;
-  background: #090d14;
+  background: #0d0d10;
 }
 
 .nav-shell {
-  background: rgba(9, 13, 20, 0.82);
+  background: rgba(13, 13, 16, 0.88);
   backdrop-filter: blur(16px);
   border-bottom: 1px solid rgba(255, 255, 255, 0.07);
 }
 
 .hero-grid {
   position: absolute;
-  inset: 72px 0 0 50%;
-  opacity: 0.16;
+  inset: 72px 0 0 55%;
+  opacity: 0.22;
   background-image:
-    linear-gradient(rgba(130, 170, 255, 0.22) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(130, 170, 255, 0.22) 1px, transparent 1px);
-  background-size: 56px 56px;
-  mask-image: linear-gradient(to left, black, transparent);
+    radial-gradient(circle, rgba(255, 118, 76, 0.5) 1px, transparent 1.5px);
+  background-size: 24px 24px;
+  mask-image: linear-gradient(135deg, transparent 5%, black 55%, transparent);
 }
 
 .section-kicker {
-  color: #82aaff;
+  color: #ff764c;
   font-family: monospace;
   font-size: 13px;
   letter-spacing: 0.16em;
@@ -39,7 +38,7 @@ body {
 
 .capability-card:hover,
 .project-card:hover {
-  border-color: rgba(130, 170, 255, 0.55);
+  border-color: rgba(255, 118, 76, 0.62);
   transform: translateY(-4px);
-  background: linear-gradient(145deg, rgba(130, 170, 255, 0.07), rgba(255, 255, 255, 0.012));
+  background: linear-gradient(145deg, rgba(255, 118, 76, 0.08), rgba(255, 255, 255, 0.012));
 }

@@ -15,14 +15,14 @@ export default function About() {
         <Text className="section-kicker">01 / ABOUT</Text>
         <SimpleGrid columns={{ base: 1, md: 2 }} gap={{ base: 10, md: 20 }} mt={5}>
           <Heading fontSize={{ base: "3xl", md: "5xl" }} lineHeight="1.1" letterSpacing="-0.03em">
-            Engineering breadth,<br /><Text as="span" color="blue.300">product focus.</Text>
+            Engineering breadth,<br /><Text as="span" color="orange.300" fontFamily="'Instrument Serif', Georgia, serif" fontStyle="italic" fontWeight="400">product focus.</Text>
           </Heading>
           <Text color="gray.300" fontSize="lg" lineHeight="1.9">{ProfileData.about}</Text>
         </SimpleGrid>
         <SimpleGrid columns={{ base: 1, sm: 2, md: 4 }} gap={4} mt={{ base: 14, md: 20 }}>
           {capabilities.map(([title, items]) => (
             <Box key={title} className="capability-card" p={6}>
-              <Text color="blue.300" fontWeight="800" letterSpacing="0.12em" fontSize="xs" textTransform="uppercase">{title}</Text>
+              <Text color="orange.300" fontWeight="800" letterSpacing="0.12em" fontSize="xs" textTransform="uppercase">{title}</Text>
               <Text mt={4} color="gray.300" fontSize="sm" lineHeight="1.7">{items}</Text>
             </Box>
           ))}

@@ -18,14 +18,14 @@ const theme = extendTheme({
       700: "#2d3748",
       800: "#1a202c",
       900: "#10151f",
-      950: "#090d14",
+      950: "#0d0d10",
     },
   },
   styles: {
     global: {
-      body: { bg: "#090d14", color: "#edf2f7" },
+      body: { bg: "#0d0d10", color: "#edf2f7" },
       "*": { boxSizing: "border-box" },
-      "::selection": { bg: "blue.400", color: "gray.950" },
+      "::selection": { bg: "orange.400", color: "gray.950" },
     },
   },
 });

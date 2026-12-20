@@ -11,14 +11,14 @@ export default function Experience() {
           {ExperienceData.map((exp, index) => (
             <Flex key={`${exp.position}-${exp.duration}`} direction={{ base: "column", md: "grid" }} templateColumns="220px 1fr" gap={{ base: 5, md: 12 }} py={10} borderTop="1px solid" borderColor="whiteAlpha.200">
               <Box>
-                <Text color="blue.300" fontWeight="700">{exp.duration}</Text>
+                <Text color="orange.300" fontWeight="700">{exp.duration}</Text>
                 <Text color="gray.500" mt={2} fontSize="sm">{exp.location}</Text>
               </Box>
               <Box>
                 <Flex justify="space-between" align="start" gap={4}>
                   <Box>
                     <Heading size="lg">{exp.position}</Heading>
-                    <Text color="blue.300" mt={1} fontWeight="600">{exp.company}</Text>
+                    <Text color="orange.300" mt={1} fontWeight="600">{exp.company}</Text>
                   </Box>
                   <Text color="gray.600" fontSize="sm" display={{ base: "none", md: "block" }}>0{index + 1}</Text>
                 </Flex>
@@ -27,7 +27,7 @@ export default function Experience() {
                   {exp.listItems.map((item) => <ListItem key={item}>{item}</ListItem>)}
                 </UnorderedList>
                 <Flex mt={6} gap={2} wrap="wrap">
-                  {exp.badges.map((badge) => <Badge key={badge} variant="outline" colorScheme="blue" px={3} py={1}>{badge}</Badge>)}
+                  {exp.badges.map((badge) => <Badge key={badge} variant="outline" colorScheme="orange" px={3} py={1}>{badge}</Badge>)}
                 </Flex>
               </Box>
             </Flex>

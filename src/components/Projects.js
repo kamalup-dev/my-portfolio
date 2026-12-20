@@ -17,12 +17,12 @@ export default function Projects() {
               <Box mt={10}>
                 <Heading size="xl">{project.name}</Heading>
                 <Text mt={4} color="gray.300" lineHeight="1.8">{project.description}</Text>
-                <Box mt={5} pl={4} borderLeft="2px solid" borderColor="blue.400">
+                <Box mt={5} pl={4} borderLeft="2px solid" borderColor="orange.400">
                   {project.highlights.map((highlight) => <Text key={highlight} color="gray.400" fontSize="sm" mt={1}>{highlight}</Text>)}
                 </Box>
               </Box>
               <Flex mt={8} gap={2} wrap="wrap">
-                {project.badges.map((badge) => <Badge key={badge} bg="whiteAlpha.100" color="blue.200" px={3} py={1}>{badge}</Badge>)}
+                {project.badges.map((badge) => <Badge key={badge} bg="whiteAlpha.100" color="orange.200" px={3} py={1}>{badge}</Badge>)}
               </Flex>
             </Box>
           ))}

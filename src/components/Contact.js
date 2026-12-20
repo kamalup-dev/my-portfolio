@@ -14,11 +14,11 @@ export default function Contact() {
           {ProfileData.contact}
         </Text>
         <Box mt={10} display="flex" gap={4} flexWrap="wrap">
-          <Button as="a" href={`mailto:${ProfileData.email}`} leftIcon={<FaEnvelope />} colorScheme="blue" size="lg">Email me</Button>
+          <Button as="a" href={`mailto:${ProfileData.email}`} leftIcon={<FaEnvelope />} colorScheme="orange" size="lg">Email me</Button>
           <Button as="a" href={ProfileData.linkedin} isExternal target="_blank" rel="noopener noreferrer" leftIcon={<FaLinkedin />} variant="outline" size="lg" borderColor="gray.600">LinkedIn</Button>
         </Box>
         <Text mt={8} color="gray.500">{ProfileData.phone} · {ProfileData.email}</Text>
-        <Link href={ProfileData.github} isExternal target="_blank" rel="noopener noreferrer" color="blue.300" fontSize="sm" mt={3} display="inline-block">github.com/kamalup-dev</Link>
+        <Link href={ProfileData.github} isExternal target="_blank" rel="noopener noreferrer" color="orange.300" fontSize="sm" mt={3} display="inline-block">github.com/kamalup-dev</Link>
       </Container>
     </Box>
   );
